@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+merged_data.csv
+merged_data.html
+
+# OS
+.DS_Store
+Thumbs.db
